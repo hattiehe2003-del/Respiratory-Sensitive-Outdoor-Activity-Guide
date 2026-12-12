@@ -1,328 +1,4 @@
 timestamp,station_id,station_type,aqhi_raw,capped_aqhi,is_substituted,is_10_plus,is_missing,is_unavailable,is_invalid
-2026-12-04 18:00:00+08:00,Causeway Bay,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Central,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Central/Western,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Eastern,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Kwai Chung,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Kwun Tong,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Mong Kok,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,North,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Sha Tin,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Sham Shui Po,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Southern,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Tai Po,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Tap Mun,General Stations,-,,False,False,False,True,False
-2026-12-04 18:00:00+08:00,Tseung Kwan O,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Tsuen Wan,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Tuen Mun,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 18:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Causeway Bay,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Central,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Central/Western,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Eastern,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Kwai Chung,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Kwun Tong,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Mong Kok,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,North,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Sha Tin,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Sham Shui Po,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Southern,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Tai Po,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Tap Mun,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Tseung Kwan O,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Tsuen Wan,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Tuen Mun,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 19:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Causeway Bay,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Central,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Central/Western,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Eastern,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Kwai Chung,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Kwun Tong,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Mong Kok,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,North,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Sha Tin,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Sham Shui Po,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Southern,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Tai Po,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Tap Mun,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Tseung Kwan O,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Tsuen Wan,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Tuen Mun,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 20:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Causeway Bay,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Central,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Central/Western,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Eastern,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Kwai Chung,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Kwun Tong,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Mong Kok,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,North,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Sha Tin,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Sham Shui Po,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Southern,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Tai Po,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Tap Mun,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Tseung Kwan O,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Tsuen Wan,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Tuen Mun,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 21:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Causeway Bay,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Central,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Central/Western,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Eastern,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Kwai Chung,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Kwun Tong,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Mong Kok,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,North,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Sha Tin,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Sham Shui Po,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Southern,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Tai Po,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Tap Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Tseung Kwan O,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Tsuen Wan,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Tuen Mun,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 22:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Causeway Bay,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Central,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Central/Western,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Eastern,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Kwai Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Kwun Tong,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Mong Kok,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,North,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Sha Tin,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Sham Shui Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Southern,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Tai Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Tap Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Tseung Kwan O,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Tsuen Wan,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Tuen Mun,General Stations,4,4.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-04 23:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Central,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Central/Western,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Eastern,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Kwai Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Kwun Tong,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Mong Kok,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,North,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Sha Tin,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Sham Shui Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Southern,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Tai Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Tap Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Tseung Kwan O,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Tsuen Wan,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Tuen Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 00:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Central,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Central/Western,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Eastern,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Kwai Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Kwun Tong,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Mong Kok,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,North,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Sha Tin,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Sham Shui Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Southern,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Tai Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Tap Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Tseung Kwan O,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Tsuen Wan,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Tuen Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 01:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Central,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Central/Western,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Eastern,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Kwai Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Kwun Tong,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Mong Kok,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,North,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Sha Tin,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Sham Shui Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Southern,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Tai Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Tap Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Tseung Kwan O,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Tsuen Wan,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Tuen Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 02:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Central,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Central/Western,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Eastern,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Kwai Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Kwun Tong,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Mong Kok,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,North,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Sha Tin,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Sham Shui Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Southern,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Tai Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Tap Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Tseung Kwan O,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Tsuen Wan,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Tuen Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 03:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Central,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Central/Western,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Eastern,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Kwai Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Kwun Tong,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Mong Kok,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,North,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Sha Tin,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Sham Shui Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Southern,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Tai Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Tap Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Tseung Kwan O,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Tsuen Wan,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Tuen Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 04:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Central,Roadside Stations,4,4.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Central/Western,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Eastern,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Kwai Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Kwun Tong,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Mong Kok,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,North,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Sha Tin,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Sham Shui Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Southern,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Tai Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Tap Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Tseung Kwan O,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Tsuen Wan,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Tuen Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 05:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Central,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Central/Western,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Eastern,General Stations,4,4.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Kwai Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Kwun Tong,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Mong Kok,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,North,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Sha Tin,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Sham Shui Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Southern,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Tai Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Tap Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Tseung Kwan O,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Tsuen Wan,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Tuen Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 06:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Central,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Central/Western,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Eastern,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Kwai Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Kwun Tong,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Mong Kok,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,North,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Sha Tin,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Sham Shui Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Southern,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Tai Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Tap Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Tseung Kwan O,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Tsuen Wan,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Tuen Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 07:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Central,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Central/Western,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Eastern,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Kwai Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Kwun Tong,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Mong Kok,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,North,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Sha Tin,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Sham Shui Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Southern,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Tai Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Tap Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Tseung Kwan O,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Tsuen Wan,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Tuen Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 08:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Central,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Central/Western,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Eastern,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Kwai Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Kwun Tong,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Mong Kok,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,North,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Sha Tin,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Sham Shui Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Southern,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Tai Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Tap Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Tseung Kwan O,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Tsuen Wan,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Tuen Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Tung Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 09:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Central,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Central/Western,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Eastern,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Kwai Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Kwun Tong,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Mong Kok,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,North,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Sha Tin,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Sham Shui Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Southern,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Tai Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Tap Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Tseung Kwan O,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Tsuen Wan,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Tuen Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
-2026-12-05 10:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Central,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Central/Western,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Eastern,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Kwai Chung,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Kwun Tong,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Mong Kok,Roadside Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,North,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Sha Tin,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Sham Shui Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Southern,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Tai Po,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Tap Mun,General Stations,2,2.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Tseung Kwan O,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Tsuen Wan,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Tuen Mun,General Stations,3,3.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
-2026-12-05 11:00:00+08:00,Yuen Long,General Stations,3,3.0,False,False,False,False,False
 2026-12-05 12:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
 2026-12-05 12:00:00+08:00,Central,Roadside Stations,3,3.0,False,False,False,False,False
 2026-12-05 12:00:00+08:00,Central/Western,General Stations,3,3.0,False,False,False,False,False
@@ -3023,3 +2699,327 @@ timestamp,station_id,station_type,aqhi_raw,capped_aqhi,is_substituted,is_10_plus
 2026-12-11 17:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
 2026-12-11 17:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
 2026-12-11 17:00:00+08:00,Yuen Long,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Central,Roadside Stations,3,3.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Eastern,General Stations,3,3.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Mong Kok,Roadside Stations,3,3.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Sha Tin,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Southern,General Stations,3,3.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Tai Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Tap Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 18:00:00+08:00,Yuen Long,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Central,Roadside Stations,3,3.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Central/Western,General Stations,3,3.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Eastern,General Stations,3,3.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Mong Kok,Roadside Stations,3,3.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Sha Tin,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Southern,General Stations,3,3.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Tai Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Tap Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Tuen Mun,General Stations,3,3.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 19:00:00+08:00,Yuen Long,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Central,Roadside Stations,3,3.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Eastern,General Stations,3,3.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Mong Kok,Roadside Stations,3,3.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Sha Tin,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Southern,General Stations,3,3.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Tai Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Tap Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 20:00:00+08:00,Yuen Long,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Causeway Bay,Roadside Stations,3,3.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Central,Roadside Stations,3,3.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Eastern,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Sha Tin,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Tai Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Tap Mun,General Stations,1,1.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 21:00:00+08:00,Yuen Long,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Causeway Bay,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Central,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Eastern,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Sha Tin,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Tai Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Tap Mun,General Stations,1,1.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 22:00:00+08:00,Yuen Long,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Causeway Bay,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Central,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Eastern,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Sha Tin,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Tai Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Tap Mun,General Stations,1,1.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-11 23:00:00+08:00,Yuen Long,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Causeway Bay,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Central,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Eastern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Sha Tin,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Tai Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Tap Mun,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 00:00:00+08:00,Yuen Long,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Causeway Bay,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Central,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Eastern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Sha Tin,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Tai Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Tap Mun,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 01:00:00+08:00,Yuen Long,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Causeway Bay,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Central,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Eastern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Sha Tin,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Tai Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Tap Mun,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 02:00:00+08:00,Yuen Long,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Causeway Bay,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Central,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Eastern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Sha Tin,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Tai Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Tap Mun,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Tung Chung,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 03:00:00+08:00,Yuen Long,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Causeway Bay,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Central,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Eastern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Sha Tin,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Tai Po,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Tap Mun,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Tung Chung,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 04:00:00+08:00,Yuen Long,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Causeway Bay,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Central,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Eastern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,North,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Sha Tin,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Tai Po,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Tap Mun,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Tung Chung,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 05:00:00+08:00,Yuen Long,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Causeway Bay,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Central,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Eastern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Sha Tin,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Tai Po,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Tap Mun,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Tung Chung,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 06:00:00+08:00,Yuen Long,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Causeway Bay,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Central,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Eastern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Sha Tin,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Tai Po,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Tap Mun,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Tung Chung,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 07:00:00+08:00,Yuen Long,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Causeway Bay,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Central,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Eastern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Sha Tin,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Tai Po,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Tap Mun,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Tung Chung,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 08:00:00+08:00,Yuen Long,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Causeway Bay,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Central,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Eastern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Sha Tin,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Tai Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Tap Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 09:00:00+08:00,Yuen Long,General Stations,1,1.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Causeway Bay,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Central,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Eastern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Sha Tin,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Tai Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Tap Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 10:00:00+08:00,Yuen Long,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Causeway Bay,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Central,Roadside Stations,3,3.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Central/Western,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Eastern,General Stations,3,3.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Kwai Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Kwun Tong,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Mong Kok,Roadside Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,North,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Sha Tin,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Sham Shui Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Southern,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Tai Po,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Tap Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Tseung Kwan O,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Tsuen Wan,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Tuen Mun,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Tung Chung,General Stations,2,2.0,False,False,False,False,False
+2026-12-12 11:00:00+08:00,Yuen Long,General Stations,2,2.0,False,False,False,False,False
